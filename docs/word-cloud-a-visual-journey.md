@@ -319,20 +319,19 @@ Dynamic word clouds have found homes in live event production (conference word w
 
 The public [Wordcloud.art samples page](https://www.wordcloud.art/en/samples) exposes its animated heart example as a sequence of SVG frames. That detail matters: the motion is not a video-only effect, but a series of vector states that can be inspected, embedded, or recomposed for the web. Four representative frames show the transition from a sparse outline to a dense, fully formed word cloud:
 
-Below is an exported SMIL SVG animation (words easing in), shown without interactive controls.
+Below is a GIF preview built from selected keyframes, shown as a lightweight animation sample.
 
 ## Dynamic SVG Word Cloud
 
-下面展示的是 SMIL 动画 SVG。若 GitHub 页面未自动播放，请点击下方链接打开原始 SVG 查看动画效果。
+下面展示的是 GIF 预览动画（仅保留部分关键帧，不展示完整动态序列）。
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="assets/word-cloud-a-visual-journey/dynamic-word-cloud-smil.svg" alt="Dynamic SVG word cloud (SMIL)" /><br/><sub>Dynamic SVG word cloud (SMIL)</sub></td>
+    <td align="center" width="50%"><img src="assets/word-cloud-a-visual-journey/dynamic-word-cloud-preview.gif" alt="Dynamic word cloud preview (GIF, partial frames)" /><br/><sub>Dynamic word cloud preview (GIF, partial frames)</sub></td>
     <td width="50%"></td>
   </tr>
 </table>
 
-[Open the animated SVG directly](./assets/word-cloud-a-visual-journey/dynamic-word-cloud-smil.svg)
 
 ---
 
