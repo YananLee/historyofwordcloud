@@ -323,7 +323,7 @@ Below is an exported SMIL SVG animation (words easing in), shown without interac
 
 ## Dynamic SVG Word Cloud
 
-下面直接展示带 SMIL 动画的 SVG（无交互控件）。
+下面展示的是 SMIL 动画 SVG。若 GitHub 首页未自动播放，请点击下方链接打开原始 SVG 查看动画效果。
 
 <table>
   <tr>
@@ -332,7 +332,7 @@ Below is an exported SMIL SVG animation (words easing in), shown without interac
   </tr>
 </table>
 
-The full local SVG sequence contains ten frames: `heart2_20251130_234401.svg`, `heart2_20251130_234410.svg`, `heart2_20251130_234416.svg`, `heart2_20251130_234421.svg`, `heart2_20251130_234425.svg`, `heart2_20251130_234430.svg`, `heart2_20251130_234434.svg`, `heart2_20251130_234438.svg`, `heart2_20251130_234442.svg`, and `heart2_20251130_234445.svg`.
+[Open the animated SVG directly](docs/assets/word-cloud-a-visual-journey/dynamic-word-cloud-smil.svg)
 
 ---
 
