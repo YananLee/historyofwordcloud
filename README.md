@@ -327,7 +327,7 @@ Below is a GIF preview built from selected keyframes, shown as a lightweight ani
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="docs/assets/word-cloud-a-visual-journey/dynamic-word-cloud-preview.gif" alt="Dynamic word cloud preview (GIF, partial frames)" /><br/><sub>Dynamic word cloud preview (GIF, partial frames)</sub></td>
+    <td align="center" width="50%"><img src="docs/assets/word-cloud-a-visual-journey/wordcloud_20260508_203636.gif" alt="Dynamic word cloud preview (GIF, partial frames)" /><br/><sub>Dynamic word cloud preview (GIF, partial frames)</sub></td>
     <td width="50%"></td>
   </tr>
 </table>
